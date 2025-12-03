@@ -1,0 +1,7 @@
+
+
+//Criando a particula
+//Criando meu sistema de particula
+ps = part_system_create(ps_brilho_chamas)
+
+part_system_position(ps, x, y)

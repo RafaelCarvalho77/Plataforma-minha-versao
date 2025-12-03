@@ -1,0 +1,3 @@
+caixa_dialogo = noone
+
+
